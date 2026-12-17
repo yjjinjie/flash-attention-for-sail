@@ -1,0 +1,32 @@
+{
+  "ppu1.0": {
+    "counts": {
+      "on": 46,
+      "off": 45
+    },
+    "comparisons": {
+      "off_vs_on": {
+        "common": 45,
+        "added": [
+          "_ZN7cutlassL13device_kernelIN5flash11enable_sm80INS1_16FlashAttnFwdSm80INS1_25CollectiveMainloopFwdSm80ILi4ELi1ELb0EN4cute5tupleIJNS5_1CILi128EEES8_NS7_ILi64EEEEEELi64ENS_10bfloat16_tEfNS_4arch7PPU0010ELb1ELb0ELb0ELb0ELb0ELb0ELi1ELb0ELb0ELb0ESB_Lb0ENS1_9QsaConfigELb0EEENS1_21CollectiveEpilogueFwdINS6_IJS8_S9_S8_EEENS6_IJNS7_ILi1EEESI_SI_EEESB_SD_Li128ELb0ELb0ELb0ELb0ELb0ESE_EENS1_19SingleTileSchedulerILb0ELb0ELb0ELi128ELb0EEELb1EEEEEEEvNT_6ParamsE"
+        ],
+        "removed": [],
+        "changed": {}
+      }
+    }
+  },
+  "ppu1.5": {
+    "counts": {
+      "on": 0,
+      "off": 0
+    },
+    "comparisons": {
+      "off_vs_on": {
+        "common": 0,
+        "added": [],
+        "removed": [],
+        "changed": {}
+      }
+    }
+  }
+}
